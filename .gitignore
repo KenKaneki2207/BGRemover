@@ -1,2 +1,5 @@
-bg
-__pycache__
+bg/
+__pycache__/
+*.pyc
+.env
+.DS_Store
